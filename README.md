@@ -11,10 +11,10 @@
 
 ### 🚀 About Me
 - 🎓 President, **Faculty of Computing Students Association (FOCOSA)**, University of Uyo
-- 💼 Backend Engineer at [Kwekmarket.com](https://kwekmarket.com)
+- 💼 Full Stack Developer at [voxcard.com](https://voxcard.vercel.app)
 - 🔧 Passionate about **optimizing performance & scalability** with Python
-- 🌱 Currently exploring advanced **database optimization** techniques
-- 👯 Looking to collaborate on **high-scale backend systems**
+- 🌱 Currently exploring advanced **Solidity && Web3** techniques
+- 👯 Looking to collaborate on **high-scale Decentralized systems**
 
 ### 💻 Tech Stack
 <p align="left">
